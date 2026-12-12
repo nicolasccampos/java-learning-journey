@@ -3,6 +3,8 @@
 *.jar
 *.war
 *.ear
+*.class
+bin/
 
 # Build directories
 /target/
