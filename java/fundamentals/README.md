@@ -1,28 +1,30 @@
 # Java Fundamentals
 
-Estudos práticos dos fundamentos da linguagem Java.
+Exercícios e implementações voltados aos fundamentos da linguagem Java.
 
-## Escopo
+Esta seção reúne a prática de lógica de programação e os recursos básicos da linguagem, servindo de base para os estudos de orientação a objetos e desenvolvimento backend.
 
-- Estrutura de um programa Java e método `main`.
-- Variáveis, constantes e tipos primitivos.
-- Tipos de referência e `String`.
-- Operadores e expressões.
+## Conteúdos
+
+- Variáveis e tipos de dados.
+- Operadores aritméticos, relacionais e lógicos.
 - Entrada e saída de dados.
-- Condicionais e estruturas de repetição.
-- Métodos e decomposição de problemas.
-- Arrays e manipulação de strings.
+- Estruturas condicionais (`if/else`).
+- Estruturas de repetição (`for` e `while`).
+- Métodos, parâmetros e retornos.
+- Arrays e manipulação de dados.
+- Strings.
 
-## Relação com o Bootcamp
+## Exercícios
 
-O Bootcamp Itaú + DIO já registra estudos de introdução ao ambiente, tipos, variáveis, operadores e estruturas de controle. Seus exemplos e desafios originais permanecem no [repositório do Bootcamp](https://github.com/nicolasccampos/bootcamp-java-ia-itau).
+| Exercício | Conceitos trabalhados |
+|---|---|
+| [Number Range Analyzer](exercises/number-range-analyzer/README.md) | Operadores, condicionais, laços, métodos, parâmetros, retornos e reutilização de lógica. |
 
-Esta seção será usada para revisar, aprofundar ou praticar esses assuntos e para registrar conteúdos complementares que ainda precisem ser estudados.
+## Próximos estudos
 
-## Anotações
+- Arrays em Java.
+- Percorrimento e manipulação de arrays.
+- Strings e operações com texto.
 
-[Consultar anotações de Java — Studie and Grow](https://nicolasccampos.github.io/studie-and-grow/notas/Java.html)
-
-## Práticas
-
-Exercícios e experimentos serão adicionados aqui quando forem realizados. Cada item deve indicar o conceito praticado e seu objetivo.
+Novos exercícios serão adicionados conforme os conteúdos forem estudados e praticados.

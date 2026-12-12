@@ -1,58 +1,28 @@
-# Java Learning Journey ☕
+# Java Learning Journey
 
-Repositório pessoal de estudos e prática em Java, criado para registrar a evolução na linguagem por meio de exercícios, experimentos e projetos de aprendizagem.
+Repositório dedicado aos meus estudos e à minha evolução no desenvolvimento com Java.
 
-O objetivo não é reproduzir cursos nem acumular códigos soltos. Este espaço reúne aplicações práticas de conhecimentos aprendidos em diferentes fontes e aprofundados ao longo do tempo.
+Aqui registro exercícios, implementações e projetos desenvolvidos ao longo da aprendizagem, desde os fundamentos da linguagem até conceitos utilizados no desenvolvimento backend.
 
-## Como este repositório está organizado
+A proposta é aprender na prática, consolidar os conceitos e construir uma base que permita desenvolver aplicações com autonomia.
 
-| Diretório | Finalidade |
+## Organização
+
+O repositório está dividido por áreas de estudo:
+
+| Diretório | Conteúdo |
 |---|---|
-| [`learning-sources/`](learning-sources/README.md) | Cursos, bootcamps e outras fontes que fazem parte da trajetória. |
-| [`java/`](java/README.md) | Estudos e implementações relacionados à linguagem Java. |
-| [`problem-solving/`](problem-solving/README.md) | Exercícios, desafios e experimentos para desenvolver raciocínio e prática. |
-| [`projects/`](projects/README.md) | Projetos de aprendizagem com escopo, requisitos e documentação próprios. |
-| [`computer-science/`](computer-science/README.md) | Fundamentos de computação, estruturas de dados e algoritmos. |
+| [computer-science/](computer-science/README.md) | Fundamentos de Ciência da Computação. |
+| [java/](java/README.md) | Estudos, exercícios e projetos em Java. |
 
-## Fontes de aprendizagem
+Cada área possui seu próprio README, com a organização dos conteúdos e links para os exercícios e projetos correspondentes.
 
-- [Bootcamp Java + IA — Itaú + DIO](learning-sources/bootcamp-java-ia-itau.md)
-- [Anotações de Java — Studie and Grow](https://nicolasccampos.github.io/studie-and-grow/notas/Java.html)
-- [Página principal de anotações — Studie and Grow](https://nicolasccampos.github.io/studie-and-grow/)
+## Como estudar este repositório
 
-As anotações conceituais permanecem na página dedicada. Este repositório concentra o código, a prática e os projetos, evitando manter cópias da mesma documentação em lugares diferentes.
+Os conteúdos são organizados por assunto, acompanhando o avanço dos estudos.
 
-## Como o aprendizado é registrado
+Os exercícios e projetos são desenvolvidos conforme os conceitos são aprendidos, permitindo aplicar conhecimentos, identificar dificuldades e evoluir gradualmente.
 
-Os conteúdos podem aparecer em diferentes fontes. Por isso, a organização deste repositório é por assunto e tipo de prática, não pela ordem de aulas de um curso.
+## Objetivo
 
-- **Estudos:** exemplos pequenos para explorar um conceito.
-- **Exercícios:** problemas curtos para praticar conhecimentos específicos.
-- **Desafios:** problemas que exigem combinar mais de um conceito.
-- **Projetos:** aplicações com requisitos e critérios de conclusão definidos.
-
-Um conteúdo não será considerado dominado apenas porque foi estudado ou porque existe código relacionado a ele. O domínio será verificado pela capacidade de explicar, aplicar e justificar soluções.
-
-## Projetos de aprendizagem
-
-Os projetos serão adicionados quando seus pré-requisitos forem estudados. Cada projeto terá seu próprio diretório e README, com objetivo, requisitos, conceitos aplicados, instruções de execução e retrospectiva do aprendizado.
-
-## Tecnologias
-
-- Java (versão especificada por projeto ou exercício)
-- Git e GitHub
-- IntelliJ IDEA
-
-Ferramentas adicionais serão registradas quando forem realmente necessárias. Este repositório começa com Java puro: frameworks como Spring Boot entram em uma etapa posterior da formação.
-
-## Progresso
-
-O conteúdo é desenvolvido gradualmente. Diretórios futuros só serão criados quando houver material real para registrar, evitando pastas vazias e uma estrutura que pareça uma grade de curso.
-
-## Autor
-
-Nicolas Coimbra de Campos  
-Estudante de Ciência da Computação, com foco de desenvolvimento em Backend Java.
-
-- GitHub: [@nicolasccampos](https://github.com/nicolasccampos)
-- Anotações: [Studie and Grow](https://nicolasccampos.github.io/studie-and-grow/)
+Construir uma base sólida em Java e Ciência da Computação, avançando posteriormente para orientação a objetos, estruturas de dados, bancos de dados e desenvolvimento backend com Spring Boot.
