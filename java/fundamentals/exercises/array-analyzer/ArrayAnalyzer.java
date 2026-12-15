@@ -3,40 +3,40 @@ import java.util.Scanner;
 
 public class ArrayAnalyzer {
 
-    public static int calculateSum(int[] n) {
+    public static int calculateSum(int[] numbers) {
         int sum = 0;
 
-        for (int i = 0; i < n.length; i++) {
-            sum += n[i];
+        for (int i = 0; i < numbers.length; i++) {
+            sum += numbers[i];
         }
 
         return sum;
     }
-    public static int countEvenNumbers(int[] n) {
+    public static int countEvenNumbers(int[] numbers) {
         int count = 0;
 
-        for (int i = 0; i < n.length; i++) {
-            if (n[i] % 2 == 0) {
+        for (int i = 0; i < numbers.length; i++) {
+            if (numbers[i] % 2 == 0) {
                 count++;
             }
         }
 
         return count;
     }
-    public static int findLargest(int[] n){
-        int largest = n[0];
-        for (int i = 1; i < n.length; i++){
-            if (n[i] > largest){
-                largest = n[i];
+    public static int findLargest(int[] numbers){
+        int largest = numbers[0];
+        for (int i = 1; i < numbers.length; i++){
+            if (numbers[i] > largest){
+                largest = numbers[i];
             }
         }
         return largest;
     }
-    public static int findSmallest(int[] n) {
-        int smallest = n[0];
-        for (int i = 1; i < n.length; i++) {
-            if (n[i] < smallest) {
-                smallest = n[i];
+    public static int findSmallest(int[] numbers) {
+        int smallest = numbers[0];
+        for (int i = 1; i < numbers.length; i++) {
+            if (numbers[i] < smallest) {
+                smallest = numbers[i];
             }
         }
         return smallest;
@@ -51,19 +51,27 @@ public class ArrayAnalyzer {
             System.out.println("Entrada inválida. Por favor, digite um número inteiro.");
             input.next(); 
         }
-        int n = input.nextInt();
-        while (n <= 0) {
+        int arraySize = input.nextInt();
+
+        while (arraySize <= 0) {
             System.out.println("O tamanho do array deve ser um número inteiro positivo. Por favor, digite novamente: ");
+
+            while (!input.hasNextInt()) {
+                System.out.println("Entrada inválida. Por favor, digite um número inteiro.");
+                input.next();
+            }
+
+            arraySize = input.nextInt();
+        }
+
+        int[] numbers = new int[arraySize];
+        System.out.println("Digite os elementos do array: ");
+
+        for (int i = 0; i < arraySize; i++){
             while(!input.hasNextInt()) {
                 System.out.println("Entrada inválida. Por favor, digite um número inteiro.");
                 input.next(); 
             }
-            n = input.nextInt();
-        }
-        int[] numbers = new int[n];
-
-        System.out.println("Digite os elementos do array: ");
-        for (int i = 0; i < n; i++){
             numbers[i] = input.nextInt();
         }
 

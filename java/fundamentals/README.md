@@ -20,11 +20,4 @@ Esta seção reúne a prática de lógica de programação e os recursos básico
 | Exercício | Conceitos trabalhados |
 |---|---|
 | [Number Range Analyzer](exercises/number-range-analyzer/README.md) | Operadores, condicionais, laços, métodos, parâmetros, retornos e reutilização de lógica. |
-
-## Próximos estudos
-
-- Arrays em Java.
-- Percorrimento e manipulação de arrays.
-- Strings e operações com texto.
-
-Novos exercícios serão adicionados conforme os conteúdos forem estudados e praticados.
+| [Array Analyzer](exercises/array-analyzer/README.md) | Arrays, percorrimento, métodos, laços, condicionais e validação de entrada com `Scanner`. |
