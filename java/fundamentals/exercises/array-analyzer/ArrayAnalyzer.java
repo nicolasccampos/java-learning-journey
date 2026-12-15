@@ -47,7 +47,19 @@ public class ArrayAnalyzer {
         Scanner input = new Scanner(System.in);
         System.out.println("Digite o tamanho do array: ");
 
+        while(!input.hasNextInt()) {
+            System.out.println("Entrada inválida. Por favor, digite um número inteiro.");
+            input.next(); 
+        }
         int n = input.nextInt();
+        while (n <= 0) {
+            System.out.println("O tamanho do array deve ser um número inteiro positivo. Por favor, digite novamente: ");
+            while(!input.hasNextInt()) {
+                System.out.println("Entrada inválida. Por favor, digite um número inteiro.");
+                input.next(); 
+            }
+            n = input.nextInt();
+        }
         int[] numbers = new int[n];
 
         System.out.println("Digite os elementos do array: ");
@@ -59,11 +71,6 @@ public class ArrayAnalyzer {
         int evenCount = countEvenNumbers(numbers);
         int largest = findLargest(numbers);
         int smallest = findSmallest(numbers);
-
-        sum = calculateSum(numbers);
-        evenCount = countEvenNumbers(numbers);
-        largest = findLargest(numbers);
-        smallest = findSmallest(numbers);
 
         System.out.println("Sum: " + sum);
         System.out.println("Count of even numbers: " + evenCount);
